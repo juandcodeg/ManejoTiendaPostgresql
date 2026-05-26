@@ -1,0 +1,8 @@
+.git
+__pycache__
+*.pyc
+*.pyo
+*.log
+*.err
+.streamlit
+postgres_data
